@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "env": {
+    "NODE_ENV": "production",
+    "PORT": "@port",
+    "API_PREFIX": "@api_prefix",
+    "CORS_ORIGIN": "@cors_origin",
+    "DATABASE_URL": "@database_url",
+    "LOG_LEVEL": "@log_level",
+    "REQUEST_TIMEOUT_MS": "@request_timeout_ms"
+  },
+  "functions": {
+    "src/server.ts": {
+      "runtime": "nodejs20.x"
+    }
+  }
+}
